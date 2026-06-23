@@ -1,0 +1,39 @@
+.hero {
+  background: linear-gradient(135deg, #1e3a8a 0%, #2563eb 50%, #06b6d4 100%);
+  color: #fff;
+  padding: 5rem 0 4rem;
+  text-align: center;
+}
+
+.heroTitle { font-size: clamp(2rem, 5vw, 3.25rem); font-weight: 800; margin-bottom: 1rem; line-height: 1.15; }
+
+.heroSub { font-size: 1.15rem; opacity: 0.9; max-width: 600px; margin: 0 auto 2rem; }
+
+.heroActions { display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; }
+
+.features { padding: 4rem 0; }
+
+.featureGrid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.5rem; }
+
+.featureCard {
+  text-align: center;
+  padding: 2rem 1.5rem;
+  background: var(--color-surface);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--color-border);
+}
+
+.featureIcon { font-size: 2.5rem; margin-bottom: 1rem; }
+.featureTitle { font-weight: 600; margin-bottom: 0.5rem; }
+.featureDesc { font-size: 0.875rem; color: var(--color-text-muted); }
+
+.featured { padding: 2rem 0 4rem; background: var(--color-bg); }
+
+@media (max-width: 1024px) {
+  .featureGrid { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 640px) {
+  .featureGrid { grid-template-columns: 1fr; }
+  .hero { padding: 3rem 0 2.5rem; }
+}
